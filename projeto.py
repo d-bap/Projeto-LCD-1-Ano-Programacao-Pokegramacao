@@ -508,13 +508,6 @@ def menu_de_estatistica(estadio):
                     print(e)
             case 0:
                 return
-
-# ---------------------------------------------------------------------------
-# NÃO ALTERAR O CÓDIGO A PARTIR DAQUI
-# Este bloco inicia o programa quando o ficheiro é executado diretamente, mas
-# não quando é importado (por exemplo, pelos testes automáticos).
-# ---------------------------------------------------------------------------
-
+                
 if __name__ == "__main__":
     menu_principal()
-
